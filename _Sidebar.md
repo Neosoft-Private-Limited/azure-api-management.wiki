@@ -1,6 +1,6 @@
 # [Home](https://github.com/NeoSOFT-Technologies/azure-api-management/wiki)
 
-### [Create Resource]()
+### [Create Resource](https://github.com/NeoSOFT-Technologies/azure-api-management/wiki/Create-Resource)
 ### [Developer Portal](https://github.com/NeoSOFT-Technologies/azure-api-management/wiki/Developer-Portal)
 ### [Subscription Key]()
 ### [Product and Group]()
