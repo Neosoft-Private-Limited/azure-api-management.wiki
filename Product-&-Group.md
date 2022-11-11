@@ -6,7 +6,7 @@ Product and Group is used for Access Control in Azure API Management Service
 
 ### Demo Video
 **Part 1**
-[![Part1](https://user-images.githubusercontent.com/80381121/201322481-f99ed2b1-7c3a-4296-8355-494a4a7bbd0a.png)](https://user-images.githubusercontent.com/92164758/201346671-0f12e148-2fee-4511-b9f6-671763e046c0.mp4)
+[![Part1](https://user-images.githubusercontent.com/80381121/201322481-f99ed2b1-7c3a-4296-8355-494a4a7bbd0a.png)](https://user-images.githubusercontent.com/92164758/201348316-2c923ad0-7f95-44d8-9c15-82d0107c10e0.mp4)
 
 
 ## Part 2
