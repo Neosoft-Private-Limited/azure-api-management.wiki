@@ -2,7 +2,7 @@
 
 In Azure API Management, API publishers can change API behavior through configuration using **policies**. Policies are a collection of statements that are run sequentially on the request or response of an API.
 
-The policy XML configuration is divided into inbound, backend, outbound, and on-error sections.  
+The policy XML configuration is divided into _inbound_, _backend_, _outbound_, and _on-error_ sections.  
 
 * **Inbound Policies** – These policies are executed when the API management API is called.
 * **Backend Policies** – These policies are executed when API management calls the Backend APIs
