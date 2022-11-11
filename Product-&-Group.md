@@ -3,7 +3,7 @@ Product and Group is used for Access Control in Azure API Management Service
 
 **Group**:-  It is a collection of Users, where each user is assigned single or multiple group.
 
-**Product**:- It is a collection of APIs.
+**Product**:- It is a collection of APIs. Policies can be applied int product, and it will reflect in all the APIs in product.
 
 
 ### Demo Video
