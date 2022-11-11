@@ -6,8 +6,7 @@
 
 Demo video to get the clear view of above module.
 
-[<img align="right" width="300" height="300" src="https://user-images.githubusercontent.com/80381121/132321466-f08ab7f0-d129-4a86-8970-20174bf27800.png" />  
-](https://user-images.githubusercontent.com/80381121/201318970-c0193343-598d-440f-9de1-e2e7756b58e2.mp4)
+[![AzureAPIM3](https://user-images.githubusercontent.com/80381121/201322481-f99ed2b1-7c3a-4296-8355-494a4a7bbd0a.png)](https://user-images.githubusercontent.com/80381121/201318970-c0193343-598d-440f-9de1-e2e7756b58e2.mp4)
 
 Demo video for adding Inbound Policies.
 
