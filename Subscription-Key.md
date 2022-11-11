@@ -5,6 +5,6 @@ By publishing APIs through API Management, you can easily secure API access usin
 ### Scope of subscription Key:
 1. All APIs: Grant access to all the APIs within an API Management instance.
 2. API: Grant access to the single API.
-3. Product: subscription Key associated with a single **Product ** scope.
+3. Product: subscription Key associated with a single **Product** scope.
 
 _**Note: Developer portal only have the product scope subscriptions and you can see the subscriptions under the User Profile section.**_
