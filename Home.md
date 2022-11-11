@@ -20,7 +20,7 @@ It is an interface that allows developers to configure and manage their APIs. It
 
 The developer portal provides a portal with an auto-generated API catalog, documentation, and code samples. A developer portal is a place where API consumers come to find and learn about API details. The developer can find the API key to subscribe to APIs and provide a console for testing API endpoints.
 
-## Azure API Management benefits
+## Azure API Management Benefits
 
 * Central interface to consolidate and manage thousands of APIs across multiple platforms.
 * Secures backend services access to APIs with API keys
