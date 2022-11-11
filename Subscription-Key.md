@@ -7,4 +7,4 @@ By publishing APIs through API Management, you can easily secure API access usin
 2. API: Grant access to the single API.
 3. Product: subscription Key associated with a single **Product ** scope.
 
-_**Note: Developer portal only shows the product scope subscriptions under the User Profile section.**_
+_**Note: Developer portal only have the product scope subscriptions and you can see the subscriptions under the User Profile section.**_
