@@ -4,5 +4,5 @@
 ### [Developer Portal]()
 ### [Subscription Key]()
 ### [Product and Group]()
-### [Policies](https://github.com/NeoSOFT-Technologies/azure-api-management/wiki/Policy)
+### [Policies](https://github.com/NeoSOFT-Technologies/azure-api-management/wiki/Policies)
 
