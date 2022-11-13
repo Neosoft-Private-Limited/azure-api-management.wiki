@@ -1,8 +1,5 @@
 ### Introduction
 
-Azure API Management (APIM) helps organizations publish APIs to external, partner, and internal developers to unlock the potential of their data and services. API Management provides the core competencies to ensure a successful API program through developer engagement, business insights, analytics, security, and protection. APIM enables you to create and manage modern API gateways for existing backend services hosted anywhere
-
-
 In this video we will create API management resource and add and API to the API management and test that API
 
 
