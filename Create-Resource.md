@@ -1,5 +1,9 @@
 ### Introduction
 
+**Resource** - A manageable item that is available through Azure. Virtual machines, storage accounts, web apps, databases, and virtual networks are 
+
+_examples of resources_ - Resource groups, subscriptions, management groups, and tags are also examples of resources.
+
 In this video we will create API management resource and add and API to the API management and test that API
 
 
